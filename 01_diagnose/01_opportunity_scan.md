@@ -4,7 +4,7 @@
 ## 1. Method
 1. Mapped the value chain (see `00_client_profile.md`) and assumed pain points per link (no manager interview; add one if you want the real-world validation bonus).
 2. Listed **15 use cases** across 9 functions (`use_cases_scored.csv`).
-3. Scored each 0–10 on **value** (₹ impact, strategic fit) and **feasibility** (data readiness, skills, risk, time-to-value). Scores are team judgement **[ASSUMED]**; stress-tested by shifting every score ±1.5 points: UC3, UC4 and UC11 stay in the top-right quadrant under a −1.5 shift; UC8 and UC14 drop into fill-ins (they are kept because the brief requires HR and Finance prototypes and their effort is low).
+3. Scored each 0–10 on **value** (₹ impact, strategic fit) and **feasibility** (data readiness, skills, risk, time-to-value). Scores are team judgement **[ASSUMED]**; stress-tested by shifting every score ±1.5 points: only UC3 and UC4 stay in the top-right quadrant under a −1.5 shift; UC8, UC11 and UC14 drop out (kept because the brief requires HR, Sales and Finance prototypes and their build effort is low).
 4. Selected five prototypes to cover the brief's required functions and the client's biggest pain points.
 
 ## 2. The 2×2

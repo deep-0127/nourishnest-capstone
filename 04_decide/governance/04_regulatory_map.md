@@ -1,0 +1,11 @@
+# Regulatory map — India (verify every item with counsel before reliance)
+| Law / rule | Why it matters to NourishNest | What we do |
+|---|---|---|
+| **DPDP Act 2023 + DPDP Rules 2025** (Rules notified 13 Nov 2025; most obligations phased in around 13 May 2027 per law-firm commentary) | Customer and employee personal data; breach notice to the Board and to individuals; 72-hour detailed report; consent, purpose limitation, erasure, grievance redressal | Consent notices, data inventory, retention limits, DPO contact, breach drill, vendor contracts. **Act penalties up to ₹250 cr (security safeguards) and ₹200 cr (failure to notify)** |
+| Children's data (DPDP) | Hostel/student customers may be under 18 | Age gate and parental consent flow |
+| **CERT-In directions (2022)** | Cyber-incident reporting within 6 hours | Incident runbook with CERT-In step |
+| **FSSAI** (Food Safety and Standards Act 2006 & regulations) | Licences, hygiene, labelling and claims | No AI-generated health/nutrition claims; FSSAI doc checker is Fill-in only |
+| Consumer Protection Act 2019 | Misleading ads, refund disputes, unfair trade practice | Claims check; refund policy published; human escalation |
+| Labour laws (e.g., wage codes, equal-remuneration provisions) | Hiring, onboarding, monitoring of staff | No covert monitoring; AI never decides hiring; audit trail |
+| IT Act 2000 | Cyber-security duties, intermediary issues | Security controls, access logs |
+| Hospital/clinic client contracts | Clients may impose data-handling terms | Contractual DPA; UC5 deferred |

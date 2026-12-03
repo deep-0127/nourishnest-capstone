@@ -25,6 +25,7 @@ See `03_stress_test/`.
 | 10 | Individual viva | `06_individual/viva_prep_*.md` |
 
 ## Ground rules applied
+* See `STATUS_AND_TODO.md` for what still needs humans.
 * All data synthetic (`scripts/` regenerate it with a fixed seed). No real personal data.
 * Every statistic is cited or tagged **[ASSUMED]**; items needing human verification are tagged **[VERIFY]**.
 * Every AI output has a named human owner (see `OWNERS.md`).

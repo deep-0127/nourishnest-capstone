@@ -12,7 +12,7 @@ An employee pasted ~1,800 customer records (names, phones, addresses, plan type 
 | ≤ 6 h | Report to CERT-In (its 2022 directions require reporting cyber incidents within 6 hours — **[VERIFY with counsel whether this incident qualifies]**). | AI & Risk Officer |
 | 0–24 h | Freeze free AI tools on company devices; issue 3-line staff instruction. Hold line statement for press/social. | CEO + Comms |
 | "Without delay" | Notify affected customers: what data, what risk, what we did, who to contact, no phishing-link advice. | CCO |
-| ≤ 72 h | Detailed report to the Data Protection Board — the DPDP Rules (notified 13 Nov 2025) set a 72-hour window; most obligations commence ~13 May 2027, so treat this as **mandatory practice now, binding later [VERIFY dates with counsel]**. | AI & Risk Officer |
+| ≤ 72 h | Detailed report to the Data Protection Board — the DPDP Rules (notified 13 Nov 2025) set a 72-hour window; most obligations commence 13 May 2027 under G.S.R. 843(E) and 846(E); use this as an internal readiness standard until applicable. | AI & Risk Officer |
 | 24–72 h | Support agent switched to a holding script + human escalation for all data queries; goodwill credit on request. | CCO |
 | Day 3–10 | Root-cause review; staff briefing; regulator/customer follow-up. | AI & Risk Officer + CHRO |
 
@@ -33,7 +33,7 @@ No approved AI tool, no data-classification rule staff understood, no technical 
 * Statutory exposure is *not* budgeted: DPDP Act maximum penalties run to ₹250 crore (security safeguards) and ₹200 crore (failure to notify) — maximums, not predictions; this is why the controls above are a priority.
 
 ## 6. Customer message (draft — human approval required)
-"We recently learned that some contact details of NourishNest customers were shared by mistake with a public tool. No payment information was involved. We have taken the content down, strengthened our controls and notified the authorities. Please be cautious of calls or messages asking for OTPs or payments — we will never ask. Questions: privacy@nourishnest.example."
+"We recently learned that some contact details of NourishNest customers were shared by mistake with a public tool. Our initial assessment indicates no payment information was involved; investigation is continuing. We are working to remove the content, investigate the incident and notify the appropriate authorities as applicable. We will provide updates as facts are confirmed. Please be cautious of calls or messages asking for OTPs or payments — we will never ask. Questions: privacy@nourishnest.example."
 
 ## 7. Lessons that apply to our own prototypes
 The support agent never asks for more than order ID + last 4 phone digits; marketing/HR prototypes use synthetic data only; the resume screener strips names before AI sees them.

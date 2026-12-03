@@ -1,7 +1,7 @@
 # P4 HR — Job description, bias-checked (owner: CHRO)
 ## Final JD: Kitchen Production Associate (Cook's Assistant), NourishNest Meals
-**Location:** Central kitchen, {city}. **Shifts:** 5:00–13:00 or 12:00–20:00, rotating, 6 days/week with one fixed day off.
-**Pay:** ₹{band} per month **[ASSUMED band to be set by CFO]**, PF/ESI, free meals, shift transport.
+**Location:** Central kitchen, Indore (pilot location). **Shifts:** 5:00–13:00 or 12:00–20:00, rotating, 6 days/week with one fixed day off.
+**Pay:** ₹15,000–18,000 per month **[ASSUMED illustrative band; subject to applicable wage floor and CFO approval]**, PF/ESI, free meals, shift transport.
 **What you'll do:** prepare ingredients to recipe cards, cook under a senior cook's guidance, portion and pack meals, follow FSSAI hygiene steps, record temperatures, keep your station clean.
 **You'll thrive if you:** are comfortable on your feet in a hot kitchen, follow a recipe and checklist carefully, and work well in a team. Experience helps but is **not required** — we train you in 2 weeks.
 **Must have:** ability to start within 15 days; willingness to do rotating shifts. **Nice to have:** Food-handler certificate (we sponsor it if you don't have one); Hindi/regional language + basic numeracy.

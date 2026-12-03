@@ -1,7 +1,8 @@
-# Reflection (1 page) — **write this yourself; it is graded as your own voice (2 marks)**
-Prompts only. Do not paste AI text.
-1. **Where AI did well** (one concrete example from your function, with evidence: what output, why it was good).
-2. **Where AI did badly** (one concrete error or risk you caught — e.g., a wrong figure, a biased line, an over-promise — and how you caught it).
-3. **What I rejected and why** (the same example you will use in the viva).
-4. **What I'd do differently** (process, prompting, data, verification, team coordination).
-5. **What I learned about using AI responsibly in business.**
+# Individual reflection — evidence guide
+Each student should write and sign their own one-page account. The following are factual examples available for reflection, not claims about a student's personal actions.
+- CMO: synthetic clusters recover built-in archetypes; the inherited anytime-skip email conflicts with the cut-off policy.
+- CCO: twelve deterministic cases passed, but an offline replay is not evidence of deployment.
+- CFO: the real peer raw-material ratio is not comparable to the fictional total food cost; reject a direct substitution.
+- CHRO: the baseline misses the singular `yr` in R10; the in-chat model flagged injection and assigned 38 rather than 30.
+- Risk officer: distinguish future DPDP duties from currently applicable incident reporting, and avoid claiming takedown before confirmation.
+Reflect on what you personally did, what you rejected, why, and what you would change. No personal reflection has been fabricated.

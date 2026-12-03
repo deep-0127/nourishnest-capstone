@@ -1,12 +1,8 @@
-# Prompt log — P1 Marketing (prompt → raw AI output → edited version → owner decision)
-Format required by brief. **CMO must fill the "Human edit" column with what they actually changed** and be ready to defend it.
+# Marketing prompt and revision evidence
+Inherited Claude deliverables: seeded synthetic data script, segmentation CSV, personas, campaign, email sequence and platform copy. Original raw chat transcripts and human edits were not available.
 
-| # | Prompt (summary) | Raw AI output (kept in files above) | Human edit by CMO | Verified how |
-|---|---|---|---|---|
-| 1 | "Generate a 600-row synthetic customer dataset for a Tier-2 Indian meal-subscription company with 3 hidden archetypes. No personal data." | `scripts/gen_marketing_data.py` | _fill_ | Checked columns contain no names/phones; seed reproducible |
-| 2 | "Cluster into 3 segments; profile each." | `segment_profile.csv` | _fill_ | Re-ran twice, identical; compared to hidden archetype shares (45/30/25 vs 44/30/25) |
-| 3 | "Write 2 personas + campaign concept; no health claims." | `01_`, `02_` | _fill_ | Checked against ground rules |
-| 4 | "3-email sequence, 3-platform ad copy." | `03_`, `04_` | _fill_ | Claims check line in `04_` |
+Actual revision prompt (GPT-6.2): Produce three segment-specific creative headlines and CTAs without unverifiable pricing, health, licensing or refund claims; reconcile the emails with support policy.
 
-## Rejected-output slot (needed for the viva)
-Candidate to reject: any ad line implying health benefits (e.g. "diabetic-safe meals"). Rejected because it is an unverifiable health claim and would require handling health data (DPDP). **Replace with a real rejection from your own prompting if you have one.**
+Raw output: Workday lunch — Lunch sorted. Explore weekday plans. Hostel meals — Less mess. More meals. Explore student plans. Family festive — More time together. Explore festive menus.
+
+Edited deliverables: `creatives/Final_01–03.svg` (editable vectors, importable into Canva) and matching PNGs. Rejected inherited email wording “Skip days from the app anytime” because the support policy requires a cut-off. Replaced it with “Skip before the applicable order cut-off.” Removed reliance on unverified hygiene badges. Actual human edits and Canva authoring have not been claimed.

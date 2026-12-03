@@ -21,14 +21,14 @@ See `03_stress_test/`.
 | 3 | ROI model + sensitivity | `04_decide/NourishNest_ROI_Model.xlsx` |
 | 3 | Governance pack + change plan | `04_decide/` |
 | 3 | Roadmap + board pitch + funding | `04_decide/roadmap.md`, `05_defend/` |
-| 2 | Reflection (1 page, **write yourselves**) | `06_individual/reflection_TEMPLATE.md` |
+| 2 | Individual reflection evidence guide (student-authored page required) | `06_individual/reflection_TEMPLATE.md` |
 | 10 | Individual viva | `06_individual/viva_prep_*.md` |
 
 ## Ground rules applied
 * See `STATUS_AND_TODO.md` for what still needs humans.
 * All data synthetic (`scripts/` regenerate it with a fixed seed). No real personal data.
 * Every statistic is cited or tagged **[ASSUMED]**; items needing human verification are tagged **[VERIFY]**.
-* Every AI output has a named human owner (see `OWNERS.md`).
+* Functional ownership is assigned by role; actual student names and sign-off are not supplied (see `OWNERS.md`).
 
 ## Reproduce
 ```

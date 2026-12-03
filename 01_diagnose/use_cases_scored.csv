@@ -1,0 +1,16 @@
+id,function,use_case,value,feasibility,data_sensitivity,decision,rationale
+UC1,Operations,Per-kitchen demand forecast (festive-aware),9.0,4.5,Low,ROADMAP H2,Largest ₹ lever (food waste) but needs 12+ months clean POS/ERP data first
+UC2,Operations,Menu planning & waste reduction,7.5,5.0,Low,ROADMAP H2,Depends on UC1 forecast
+UC3,Customer,WhatsApp support agent with policy limits,8.0,8.0,Medium,PROTOTYPE,High ticket volume; no-code; clear policy rules; low data need
+UC4,Marketing,Segmentation + personalised campaigns,7.5,8.5,Low,PROTOTYPE,Synthetic data; fast; measurable churn lift
+UC5,Healthcare,Diet-plan assistant for hospital clients,8.5,2.5,High,REVISIT (gated),Health-adjacent data; DPDP + clinical risk; revisit after governance matures
+UC6,Logistics,Route & dispatch optimisation,8.0,4.0,Medium,ROADMAP H3,Needs GPS/rider data integration; fuel savings real but later
+UC7,Procurement,Supplier price-brief & negotiation assistant,5.0,7.0,Low,FILL-IN,Modest saving; easy
+UC8,HR,"Kitchen-staff JD, screening, onboarding SOPs",6.5,8.0,Medium,PROTOTYPE,Attrition drives 900+ hires/yr; bias risk makes audit vital
+UC9,HR,Attrition early-warning model,4.5,3.0,High,AVOID/REVISIT,Employee surveillance risk; low trust
+UC10,Finance,Invoice reconciliation / dispute pack for B2B,6.8,6.5,Medium,ROADMAP H2,Clear pain; needs ERP access
+UC11,Sales,B2B proposal & RFP response generator,7.0,8.0,Low,PROTOTYPE,Corporate = 55% revenue; fast to pilot
+UC12,Compliance,FSSAI / hygiene document checker,4.5,6.0,Low,FILL-IN,Useful audit prep; low ₹ value
+UC13,Customer,Review & complaint sentiment mining,5.5,7.5,Low,FILL-IN,Cheap add-on to UC3 data
+UC14,Finance,Management-report & peer-benchmark summariser,6.0,8.5,Low,PROTOTYPE,Quick CFO win; verification table is core control
+UC15,Marketing,Festive creative & multilingual content factory,5.0,8.0,Low,FILL-IN,Folded into UC4 prototype

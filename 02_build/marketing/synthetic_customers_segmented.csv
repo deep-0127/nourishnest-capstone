@@ -1,0 +1,601 @@
+customer_id,city,age,plan,orders_per_month,avg_order_value,tenure_months,days_since_last_order,channel,diet_pref,festive_spike_buyer,churned,cluster
+NN100000,Indore,56,Flexi Pack,10.1,202.0,14,11,WhatsApp,Non-veg,1,0,0
+NN100001,Bhubaneswar,26,Weekday Lunch,19.6,164.0,5,20,App,Veg,1,0,2
+NN100002,Indore,38,Flexi Pack,7.4,347.0,2,1,App,Veg,0,0,0
+NN100003,Indore,24,Lunch+Dinner,44.7,86.0,5,11,WhatsApp,Non-veg,0,1,1
+NN100004,Nagpur,37,Weekday Lunch+Snack,15.8,148.0,28,3,App,Veg,0,0,2
+NN100005,Bhubaneswar,55,Weekend Special,10.4,286.0,21,6,WhatsApp,Veg,0,0,0
+NN100006,Lucknow,57,Weekend Special,8.1,297.0,9,6,WhatsApp,Non-veg,0,1,0
+NN100007,Indore,40,Flexi Pack,9.5,295.0,16,1,WhatsApp,High-protein,1,0,0
+NN100008,Bhubaneswar,31,Weekday Lunch,16.2,146.0,6,1,App,Veg,0,0,2
+NN100009,Bhubaneswar,20,Lunch+Dinner,37.5,75.0,7,3,App,Non-veg,0,0,1
+NN100010,Indore,28,Weekday Lunch,17.2,111.0,22,10,App,Non-veg,0,0,2
+NN100011,Bhubaneswar,38,Flexi Pack,11.5,338.0,28,10,WhatsApp,Non-veg,1,0,0
+NN100012,Nagpur,21,Lunch+Dinner,43.6,76.0,13,7,App,Veg,1,1,1
+NN100013,Indore,31,Weekend Special,8.4,360.0,2,13,App,Non-veg,1,1,0
+NN100014,Indore,44,Weekday Lunch,20.6,135.0,12,0,App,Veg,0,1,2
+NN100015,Nagpur,34,Weekday Lunch,18.1,117.0,20,7,App,Non-veg,1,0,2
+NN100016,Nagpur,23,Lunch+Dinner,36.3,67.0,7,8,WhatsApp,High-protein,1,1,1
+NN100017,Jaipur,26,Weekday Lunch,21.0,106.0,26,16,App,Jain,1,0,2
+NN100018,Jaipur,38,Weekend Special,10.5,293.0,25,14,WhatsApp,Non-veg,0,0,0
+NN100019,Lucknow,21,Monthly Mess,37.4,87.0,11,16,WhatsApp,Veg,1,0,1
+NN100020,Lucknow,55,Family Dinner,9.3,285.0,1,25,WhatsApp,Jain,0,0,0
+NN100021,Nagpur,30,Weekday Lunch,19.5,115.0,4,1,WhatsApp,Veg,0,1,2
+NN100022,Lucknow,47,Family Dinner,9.7,312.0,17,6,App,Non-veg,1,0,0
+NN100023,Jaipur,31,Weekend Special,3.6,304.0,2,21,App,Non-veg,0,1,0
+NN100024,Bhubaneswar,45,Weekend Special,12.9,359.0,12,5,WhatsApp,Veg,0,0,0
+NN100025,Bhubaneswar,34,Weekday Lunch,17.7,124.0,28,9,WhatsApp,High-protein,1,0,2
+NN100026,Jaipur,23,Lunch+Dinner,43.6,66.0,4,5,WhatsApp,Non-veg,0,0,1
+NN100027,Indore,31,Weekday Lunch+Snack,20.0,163.0,17,2,Corporate HR,Veg,1,0,2
+NN100028,Jaipur,33,Weekday Lunch,23.8,136.0,27,7,Corporate HR,Non-veg,0,0,2
+NN100029,Coimbatore,20,Monthly Mess,46.8,74.0,10,8,App,Veg,1,0,1
+NN100030,Coimbatore,20,Monthly Mess,45.3,68.0,14,7,App,Veg,1,0,1
+NN100031,Indore,38,Weekend Special,7.2,308.0,4,19,App,Veg,1,0,0
+NN100032,Coimbatore,28,Weekday Lunch,18.7,134.0,10,14,Corporate HR,Veg,1,0,2
+NN100033,Bhubaneswar,44,Weekday Lunch,17.9,90.0,29,4,WhatsApp,Veg,1,0,2
+NN100034,Indore,18,Monthly Mess,37.7,83.0,17,10,WhatsApp,Veg,0,0,1
+NN100035,Nagpur,40,Weekday Lunch,18.4,112.0,15,2,Corporate HR,Veg,1,0,2
+NN100036,Indore,42,Weekday Lunch+Snack,22.6,145.0,26,5,App,Jain,0,0,2
+NN100037,Jaipur,25,Monthly Mess,51.4,76.0,8,8,WhatsApp,High-protein,0,1,1
+NN100038,Indore,41,Weekday Lunch,20.5,114.0,34,14,App,Veg,0,1,2
+NN100039,Nagpur,25,Monthly Mess,43.4,74.0,13,10,Campus rep,Veg,1,0,1
+NN100040,Jaipur,41,Weekday Lunch,17.2,160.0,33,23,Corporate HR,Veg,0,0,2
+NN100041,Bhubaneswar,53,Weekend Special,8.7,308.0,17,8,App,Veg,1,0,0
+NN100042,Jaipur,24,Monthly Mess,45.1,68.0,13,15,WhatsApp,Veg,0,0,1
+NN100043,Bhubaneswar,36,Weekday Lunch,19.6,148.0,35,1,App,Non-veg,0,0,2
+NN100044,Bhubaneswar,43,Weekend Special,11.6,377.0,16,23,App,Non-veg,0,0,0
+NN100045,Coimbatore,46,Flexi Pack,11.5,307.0,12,18,App,Veg,0,1,0
+NN100046,Lucknow,26,Weekday Lunch,19.9,113.0,24,4,App,Non-veg,1,0,2
+NN100047,Lucknow,29,Weekday Lunch,18.2,146.0,11,10,Corporate HR,Non-veg,0,0,2
+NN100048,Jaipur,22,Monthly Mess,42.0,88.0,12,9,Campus rep,Veg,0,0,1
+NN100049,Bhubaneswar,24,Weekday Lunch,17.6,150.0,30,14,App,Non-veg,0,0,2
+NN100050,Nagpur,40,Weekday Lunch+Snack,20.4,118.0,10,0,Corporate HR,Veg,0,0,2
+NN100051,Nagpur,40,Weekday Lunch,19.4,142.0,12,6,WhatsApp,Jain,0,0,2
+NN100052,Jaipur,47,Family Dinner,5.8,330.0,5,13,WhatsApp,Veg,0,0,0
+NN100053,Jaipur,18,Monthly Mess,43.1,91.0,8,18,Campus rep,Veg,0,1,1
+NN100054,Jaipur,19,Lunch+Dinner,40.0,64.0,6,12,Campus rep,Non-veg,0,0,1
+NN100055,Indore,46,Weekend Special,7.0,365.0,4,20,WhatsApp,Veg,1,1,0
+NN100056,Coimbatore,19,Lunch+Dinner,36.5,85.0,1,2,Campus rep,Non-veg,0,0,1
+NN100057,Bhubaneswar,20,Monthly Mess,40.8,79.0,11,5,App,Veg,1,0,1
+NN100058,Indore,28,Weekday Lunch,18.4,132.0,2,20,Corporate HR,Jain,0,1,2
+NN100059,Coimbatore,27,Weekday Lunch,17.3,160.0,16,8,Corporate HR,Non-veg,0,0,2
+NN100060,Coimbatore,23,Monthly Mess,32.0,73.0,9,12,Campus rep,Veg,0,1,1
+NN100061,Jaipur,19,Monthly Mess,46.8,81.0,19,8,WhatsApp,High-protein,0,0,1
+NN100062,Coimbatore,21,Monthly Mess,40.2,75.0,4,1,WhatsApp,Non-veg,1,0,1
+NN100063,Nagpur,54,Family Dinner,5.6,224.0,18,13,App,Non-veg,1,0,0
+NN100064,Indore,24,Monthly Mess,35.4,87.0,6,12,WhatsApp,Jain,0,1,1
+NN100065,Coimbatore,19,Monthly Mess,41.3,93.0,16,13,Campus rep,Non-veg,1,1,1
+NN100066,Jaipur,20,Monthly Mess,36.7,65.0,13,10,WhatsApp,Veg,0,1,1
+NN100067,Jaipur,42,Weekday Lunch,24.7,140.0,33,6,App,Veg,1,0,2
+NN100068,Indore,25,Weekday Lunch,16.0,159.0,5,17,Corporate HR,Veg,0,0,2
+NN100069,Lucknow,44,Weekday Lunch,17.6,145.0,33,0,App,Veg,0,0,2
+NN100070,Lucknow,44,Weekday Lunch,17.0,135.0,14,12,App,Non-veg,0,1,2
+NN100071,Bhubaneswar,42,Weekday Lunch,21.6,136.0,14,6,Corporate HR,Veg,0,0,2
+NN100072,Nagpur,41,Weekend Special,6.8,282.0,14,13,App,Non-veg,1,1,0
+NN100073,Nagpur,27,Weekday Lunch,17.9,134.0,20,12,Corporate HR,Non-veg,1,0,2
+NN100074,Bhubaneswar,37,Weekday Lunch,19.9,124.0,34,3,App,Veg,0,0,2
+NN100075,Indore,35,Weekday Lunch+Snack,14.0,149.0,17,1,Corporate HR,Veg,0,0,2
+NN100076,Lucknow,25,Weekday Lunch,18.0,97.0,11,13,WhatsApp,Veg,0,0,2
+NN100077,Coimbatore,24,Lunch+Dinner,31.6,84.0,10,9,WhatsApp,Veg,0,0,1
+NN100078,Indore,19,Monthly Mess,46.0,71.0,8,11,App,Non-veg,0,0,1
+NN100079,Coimbatore,30,Weekend Special,6.7,285.0,4,15,WhatsApp,Non-veg,1,0,0
+NN100080,Coimbatore,21,Monthly Mess,32.6,67.0,3,9,Campus rep,Veg,0,0,1
+NN100081,Coimbatore,44,Weekday Lunch+Snack,18.5,121.0,6,4,App,High-protein,1,0,2
+NN100082,Nagpur,36,Family Dinner,8.7,299.0,21,4,WhatsApp,Jain,1,0,0
+NN100083,Coimbatore,25,Weekday Lunch,17.7,128.0,26,14,WhatsApp,Veg,1,0,2
+NN100084,Jaipur,34,Weekday Lunch+Snack,22.3,157.0,11,2,Corporate HR,High-protein,1,0,2
+NN100085,Bhubaneswar,41,Weekday Lunch+Snack,20.4,138.0,34,16,Corporate HR,Veg,0,0,2
+NN100086,Bhubaneswar,20,Monthly Mess,48.2,67.0,7,1,Campus rep,Veg,1,0,1
+NN100087,Jaipur,22,Monthly Mess,51.3,84.0,8,1,Campus rep,Veg,1,0,1
+NN100088,Jaipur,43,Weekday Lunch,20.7,140.0,4,7,WhatsApp,Non-veg,0,0,2
+NN100089,Nagpur,24,Lunch+Dinner,48.8,69.0,9,14,WhatsApp,Non-veg,0,0,1
+NN100090,Bhubaneswar,32,Weekday Lunch,19.5,119.0,8,14,WhatsApp,High-protein,1,0,2
+NN100091,Jaipur,19,Monthly Mess,33.8,80.0,1,12,WhatsApp,Veg,0,0,1
+NN100092,Coimbatore,44,Weekday Lunch,22.6,132.0,4,24,App,Veg,1,0,0
+NN100093,Coimbatore,42,Weekday Lunch+Snack,18.7,128.0,32,24,WhatsApp,Veg,0,0,2
+NN100094,Coimbatore,40,Weekday Lunch+Snack,16.9,143.0,24,8,Corporate HR,Veg,0,0,2
+NN100095,Lucknow,21,Monthly Mess,47.6,78.0,3,6,Campus rep,High-protein,1,1,1
+NN100096,Lucknow,29,Weekday Lunch,20.4,137.0,8,13,Corporate HR,Veg,1,1,2
+NN100097,Jaipur,31,Weekday Lunch,17.5,135.0,26,5,Corporate HR,Non-veg,0,0,2
+NN100098,Coimbatore,26,Weekday Lunch,17.6,124.0,29,10,WhatsApp,Veg,0,0,2
+NN100099,Coimbatore,41,Family Dinner,9.4,313.0,1,0,App,Non-veg,0,0,0
+NN100100,Jaipur,40,Weekend Special,3.2,253.0,15,12,WhatsApp,Veg,1,0,0
+NN100101,Coimbatore,24,Monthly Mess,31.3,84.0,10,14,WhatsApp,Veg,1,0,1
+NN100102,Lucknow,28,Weekday Lunch+Snack,16.7,162.0,28,13,Corporate HR,Non-veg,0,0,2
+NN100103,Nagpur,38,Family Dinner,6.6,335.0,7,8,App,Veg,0,0,0
+NN100104,Nagpur,30,Family Dinner,11.3,346.0,20,11,App,Jain,1,1,0
+NN100105,Coimbatore,23,Monthly Mess,36.2,80.0,1,8,WhatsApp,Non-veg,0,0,1
+NN100106,Bhubaneswar,39,Weekday Lunch,19.1,154.0,30,10,Corporate HR,Jain,1,0,2
+NN100107,Nagpur,34,Weekday Lunch,14.9,93.0,10,4,App,Jain,0,0,2
+NN100108,Indore,39,Weekday Lunch+Snack,20.1,141.0,25,19,Corporate HR,Veg,0,0,2
+NN100109,Nagpur,52,Family Dinner,8.1,371.0,7,12,WhatsApp,Veg,1,0,0
+NN100110,Nagpur,18,Monthly Mess,38.6,83.0,5,4,App,Veg,0,0,1
+NN100111,Bhubaneswar,24,Weekday Lunch+Snack,21.9,138.0,22,19,Corporate HR,Jain,0,1,2
+NN100112,Indore,26,Weekday Lunch+Snack,19.0,140.0,23,4,Corporate HR,Non-veg,0,0,2
+NN100113,Nagpur,25,Lunch+Dinner,29.9,84.0,19,7,WhatsApp,Veg,0,0,2
+NN100114,Coimbatore,44,Weekday Lunch,20.3,128.0,33,2,WhatsApp,Non-veg,0,0,2
+NN100115,Coimbatore,58,Flexi Pack,5.7,305.0,20,9,WhatsApp,Jain,1,0,0
+NN100116,Nagpur,45,Family Dinner,4.2,316.0,23,12,App,Non-veg,0,0,0
+NN100117,Jaipur,22,Monthly Mess,34.5,68.0,7,3,WhatsApp,Jain,1,0,1
+NN100118,Jaipur,41,Weekday Lunch+Snack,17.7,107.0,15,4,Corporate HR,Non-veg,1,0,2
+NN100119,Lucknow,22,Monthly Mess,43.0,67.0,9,8,WhatsApp,Veg,0,0,1
+NN100120,Nagpur,18,Monthly Mess,41.2,72.0,13,12,WhatsApp,High-protein,0,1,1
+NN100121,Indore,25,Monthly Mess,45.0,65.0,3,3,App,Veg,1,0,1
+NN100122,Bhubaneswar,35,Weekday Lunch,19.2,136.0,30,7,Corporate HR,Veg,0,0,2
+NN100123,Nagpur,38,Weekday Lunch,18.5,120.0,28,18,App,Veg,0,0,2
+NN100124,Indore,37,Weekday Lunch,19.8,126.0,31,2,App,Non-veg,0,0,2
+NN100125,Jaipur,20,Monthly Mess,50.5,101.0,3,0,App,Non-veg,1,0,1
+NN100126,Bhubaneswar,39,Weekday Lunch,16.0,150.0,17,27,WhatsApp,Non-veg,0,1,0
+NN100127,Bhubaneswar,41,Weekday Lunch,23.3,155.0,26,9,WhatsApp,Non-veg,1,0,2
+NN100128,Jaipur,32,Weekday Lunch,16.5,147.0,19,15,WhatsApp,Veg,1,0,2
+NN100129,Lucknow,19,Monthly Mess,43.4,75.0,11,5,App,High-protein,1,1,1
+NN100130,Bhubaneswar,32,Weekday Lunch,18.2,128.0,23,5,Corporate HR,Non-veg,0,0,2
+NN100131,Nagpur,45,Flexi Pack,3.1,322.0,11,10,App,High-protein,0,0,0
+NN100132,Bhubaneswar,20,Lunch+Dinner,45.8,90.0,13,1,WhatsApp,High-protein,0,0,1
+NN100133,Nagpur,33,Weekday Lunch+Snack,20.9,136.0,3,12,WhatsApp,Non-veg,0,0,2
+NN100134,Indore,23,Monthly Mess,39.1,78.0,15,2,App,Non-veg,0,0,1
+NN100135,Jaipur,28,Weekday Lunch,20.7,123.0,10,12,App,Non-veg,1,1,2
+NN100136,Jaipur,30,Family Dinner,4.8,340.0,25,23,App,Veg,1,0,0
+NN100137,Nagpur,25,Lunch+Dinner,40.1,80.0,18,3,WhatsApp,High-protein,0,0,1
+NN100138,Coimbatore,46,Weekend Special,13.3,237.0,9,23,App,Veg,0,0,0
+NN100139,Lucknow,24,Weekday Lunch,19.5,107.0,9,2,App,Veg,1,0,2
+NN100140,Jaipur,24,Monthly Mess,44.3,74.0,5,4,Campus rep,Veg,0,0,1
+NN100141,Bhubaneswar,25,Lunch+Dinner,42.2,79.0,14,2,Campus rep,Veg,0,0,1
+NN100142,Lucknow,31,Weekend Special,7.2,356.0,18,3,App,Jain,1,1,0
+NN100143,Lucknow,23,Monthly Mess,36.0,72.0,3,13,WhatsApp,Veg,0,1,1
+NN100144,Coimbatore,22,Monthly Mess,50.0,78.0,14,3,Campus rep,Veg,0,0,1
+NN100145,Lucknow,43,Weekday Lunch+Snack,18.1,103.0,24,1,App,Non-veg,0,0,2
+NN100146,Nagpur,34,Weekday Lunch+Snack,19.5,117.0,13,0,WhatsApp,Jain,0,0,2
+NN100147,Indore,18,Monthly Mess,40.8,71.0,3,7,App,Veg,0,0,1
+NN100148,Coimbatore,29,Weekday Lunch,23.2,111.0,11,5,Corporate HR,Veg,0,1,2
+NN100149,Jaipur,29,Weekday Lunch+Snack,19.1,130.0,8,9,App,Veg,1,0,2
+NN100150,Jaipur,32,Flexi Pack,9.7,353.0,23,16,WhatsApp,High-protein,0,0,0
+NN100151,Indore,48,Family Dinner,7.0,330.0,16,21,App,Veg,0,1,0
+NN100152,Indore,34,Weekday Lunch,23.4,147.0,13,9,App,Veg,0,0,2
+NN100153,Jaipur,18,Monthly Mess,38.1,79.0,17,2,Campus rep,Jain,0,0,1
+NN100154,Lucknow,30,Weekday Lunch+Snack,17.8,147.0,20,8,App,Veg,0,0,2
+NN100155,Lucknow,23,Monthly Mess,46.6,85.0,6,1,WhatsApp,Non-veg,1,0,1
+NN100156,Coimbatore,24,Weekday Lunch,20.9,113.0,32,28,App,Jain,0,0,2
+NN100157,Bhubaneswar,19,Lunch+Dinner,39.0,67.0,14,9,WhatsApp,Non-veg,1,0,1
+NN100158,Coimbatore,21,Monthly Mess,44.7,76.0,12,1,App,Veg,0,0,1
+NN100159,Coimbatore,38,Family Dinner,8.9,312.0,29,16,App,Veg,0,1,0
+NN100160,Lucknow,36,Weekday Lunch+Snack,18.8,127.0,35,11,App,Jain,0,0,2
+NN100161,Bhubaneswar,55,Flexi Pack,11.4,349.0,2,24,App,Veg,0,0,0
+NN100162,Bhubaneswar,26,Weekday Lunch+Snack,17.7,160.0,3,2,Corporate HR,Veg,0,0,2
+NN100163,Bhubaneswar,32,Weekday Lunch,20.2,130.0,3,9,App,Veg,0,0,2
+NN100164,Coimbatore,18,Monthly Mess,41.9,80.0,8,4,WhatsApp,Veg,0,0,1
+NN100165,Indore,41,Weekday Lunch+Snack,19.8,121.0,7,13,WhatsApp,Non-veg,0,0,2
+NN100166,Indore,34,Family Dinner,10.2,278.0,27,7,App,Non-veg,1,0,2
+NN100167,Bhubaneswar,32,Weekend Special,6.5,262.0,8,16,App,Non-veg,1,0,0
+NN100168,Jaipur,33,Weekday Lunch,22.3,146.0,7,16,Corporate HR,High-protein,0,1,2
+NN100169,Nagpur,57,Family Dinner,5.8,297.0,9,14,WhatsApp,Veg,1,0,0
+NN100170,Coimbatore,26,Weekday Lunch,19.6,101.0,24,4,Corporate HR,Veg,0,0,2
+NN100171,Coimbatore,19,Monthly Mess,45.6,69.0,9,9,App,Veg,0,1,1
+NN100172,Nagpur,30,Weekday Lunch,17.7,132.0,15,12,WhatsApp,High-protein,0,0,2
+NN100173,Bhubaneswar,45,Family Dinner,7.7,346.0,16,26,App,Veg,0,0,0
+NN100174,Jaipur,24,Weekday Lunch+Snack,15.3,137.0,19,8,WhatsApp,Veg,0,0,2
+NN100175,Coimbatore,42,Weekday Lunch,24.5,140.0,18,1,App,Veg,1,0,2
+NN100176,Nagpur,34,Weekday Lunch+Snack,16.7,130.0,32,2,Corporate HR,Veg,1,0,2
+NN100177,Lucknow,39,Flexi Pack,6.8,308.0,28,13,WhatsApp,Veg,1,0,0
+NN100178,Coimbatore,32,Weekend Special,9.7,359.0,10,2,WhatsApp,Veg,1,1,0
+NN100179,Coimbatore,21,Monthly Mess,45.0,76.0,16,10,Campus rep,Veg,1,1,1
+NN100180,Indore,38,Flexi Pack,5.2,395.0,8,0,WhatsApp,Jain,1,0,0
+NN100181,Coimbatore,41,Weekend Special,10.1,341.0,25,2,WhatsApp,Veg,0,0,0
+NN100182,Bhubaneswar,25,Lunch+Dinner,46.6,104.0,6,4,Campus rep,Jain,1,1,1
+NN100183,Coimbatore,25,Weekday Lunch,19.9,126.0,32,17,WhatsApp,Jain,1,1,2
+NN100184,Coimbatore,38,Flexi Pack,10.5,326.0,14,16,App,Veg,1,0,0
+NN100185,Indore,22,Monthly Mess,42.1,54.0,1,18,Campus rep,Non-veg,0,1,1
+NN100186,Coimbatore,26,Weekday Lunch,18.9,126.0,10,27,Corporate HR,Veg,0,1,2
+NN100187,Jaipur,39,Weekday Lunch+Snack,13.9,132.0,12,6,Corporate HR,Veg,0,0,2
+NN100188,Lucknow,22,Lunch+Dinner,41.8,80.0,12,7,Campus rep,Veg,0,0,1
+NN100189,Jaipur,30,Weekday Lunch,16.5,129.0,8,18,WhatsApp,Non-veg,1,1,2
+NN100190,Indore,55,Family Dinner,8.3,305.0,28,11,App,Non-veg,0,0,0
+NN100191,Jaipur,25,Weekday Lunch+Snack,18.3,149.0,31,12,App,Non-veg,0,0,2
+NN100192,Bhubaneswar,32,Weekday Lunch+Snack,14.1,148.0,16,10,App,Veg,0,0,2
+NN100193,Lucknow,47,Weekend Special,10.8,290.0,19,9,WhatsApp,Non-veg,0,0,0
+NN100194,Nagpur,40,Weekday Lunch,18.1,92.0,5,1,Corporate HR,Non-veg,0,0,2
+NN100195,Coimbatore,28,Weekday Lunch,17.1,124.0,26,5,Corporate HR,Veg,1,0,2
+NN100196,Nagpur,24,Monthly Mess,52.5,72.0,3,20,WhatsApp,Jain,0,1,1
+NN100197,Coimbatore,40,Flexi Pack,6.1,266.0,6,13,App,Non-veg,0,0,0
+NN100198,Lucknow,37,Weekday Lunch+Snack,25.5,128.0,9,13,Corporate HR,Veg,0,0,2
+NN100199,Coimbatore,29,Weekday Lunch+Snack,18.0,137.0,31,4,WhatsApp,Veg,0,0,2
+NN100200,Lucknow,40,Family Dinner,6.9,275.0,5,23,App,High-protein,1,0,0
+NN100201,Jaipur,48,Flexi Pack,10.8,269.0,8,15,WhatsApp,Veg,0,0,0
+NN100202,Jaipur,25,Lunch+Dinner,41.8,77.0,12,8,WhatsApp,Veg,0,0,1
+NN100203,Nagpur,31,Weekday Lunch,21.0,122.0,22,15,App,Non-veg,0,0,2
+NN100204,Jaipur,30,Weekday Lunch,20.4,139.0,11,11,WhatsApp,Non-veg,0,0,2
+NN100205,Indore,38,Weekday Lunch,18.2,124.0,26,13,Corporate HR,Non-veg,0,1,2
+NN100206,Coimbatore,33,Weekday Lunch,14.7,131.0,30,6,Corporate HR,Veg,1,0,2
+NN100207,Coimbatore,18,Monthly Mess,47.4,73.0,4,9,WhatsApp,Non-veg,1,0,1
+NN100208,Bhubaneswar,41,Weekday Lunch+Snack,14.9,146.0,12,11,Corporate HR,Veg,0,0,2
+NN100209,Nagpur,23,Monthly Mess,40.4,98.0,16,3,WhatsApp,Jain,0,0,1
+NN100210,Coimbatore,20,Monthly Mess,31.5,86.0,15,18,Campus rep,High-protein,1,0,1
+NN100211,Jaipur,25,Lunch+Dinner,37.3,80.0,14,11,WhatsApp,Veg,0,0,1
+NN100212,Coimbatore,41,Weekday Lunch,20.0,120.0,32,16,WhatsApp,Non-veg,0,0,2
+NN100213,Bhubaneswar,35,Weekend Special,10.4,355.0,25,16,WhatsApp,Jain,0,0,0
+NN100214,Jaipur,19,Lunch+Dinner,34.0,70.0,8,10,Campus rep,Veg,0,0,1
+NN100215,Coimbatore,18,Monthly Mess,43.0,90.0,4,6,Campus rep,Non-veg,0,1,1
+NN100216,Lucknow,30,Weekday Lunch,18.0,102.0,22,7,WhatsApp,Non-veg,0,0,2
+NN100217,Jaipur,41,Weekday Lunch+Snack,22.8,139.0,4,17,App,Non-veg,0,1,2
+NN100218,Bhubaneswar,44,Flexi Pack,8.8,310.0,15,22,WhatsApp,Jain,0,1,0
+NN100219,Lucknow,32,Weekday Lunch,18.8,118.0,21,6,WhatsApp,Veg,0,0,2
+NN100220,Coimbatore,40,Weekday Lunch,14.3,158.0,35,7,App,Non-veg,0,0,2
+NN100221,Nagpur,18,Lunch+Dinner,37.0,71.0,9,5,WhatsApp,Veg,0,1,1
+NN100222,Indore,25,Monthly Mess,45.5,92.0,1,11,App,Non-veg,0,1,1
+NN100223,Lucknow,45,Family Dinner,10.4,365.0,7,9,App,Veg,1,0,0
+NN100224,Bhubaneswar,44,Weekday Lunch,14.2,112.0,3,7,App,Non-veg,0,0,2
+NN100225,Indore,56,Weekend Special,10.2,271.0,18,19,App,Veg,0,0,0
+NN100226,Jaipur,25,Weekday Lunch+Snack,19.8,133.0,30,12,Corporate HR,Non-veg,0,0,2
+NN100227,Indore,20,Monthly Mess,42.8,88.0,15,17,WhatsApp,Non-veg,0,1,1
+NN100228,Lucknow,23,Lunch+Dinner,41.2,96.0,11,0,App,Non-veg,0,0,1
+NN100229,Bhubaneswar,41,Weekday Lunch,16.6,131.0,13,2,WhatsApp,Veg,1,0,2
+NN100230,Coimbatore,37,Weekday Lunch+Snack,21.6,127.0,13,13,App,Non-veg,0,1,2
+NN100231,Nagpur,24,Weekday Lunch,16.0,146.0,27,14,Corporate HR,High-protein,0,0,2
+NN100232,Nagpur,31,Family Dinner,6.9,228.0,14,19,App,Non-veg,0,0,0
+NN100233,Indore,24,Lunch+Dinner,39.9,104.0,12,11,Campus rep,Veg,1,0,1
+NN100234,Nagpur,41,Family Dinner,10.2,314.0,18,13,App,Veg,0,0,0
+NN100235,Lucknow,54,Flexi Pack,7.5,360.0,6,17,App,Veg,1,0,0
+NN100236,Bhubaneswar,21,Monthly Mess,46.4,68.0,8,8,Campus rep,Veg,1,0,1
+NN100237,Coimbatore,43,Family Dinner,7.1,294.0,5,14,App,Veg,0,1,0
+NN100238,Nagpur,30,Weekday Lunch,15.1,140.0,13,0,Corporate HR,High-protein,0,0,2
+NN100239,Bhubaneswar,27,Weekday Lunch,25.2,119.0,15,1,App,Veg,0,0,2
+NN100240,Coimbatore,39,Flexi Pack,9.2,302.0,5,18,WhatsApp,Non-veg,1,0,0
+NN100241,Indore,47,Weekend Special,11.4,354.0,10,23,App,Non-veg,0,1,0
+NN100242,Coimbatore,35,Weekday Lunch,18.2,119.0,2,12,WhatsApp,Non-veg,0,0,2
+NN100243,Lucknow,20,Monthly Mess,49.6,79.0,18,3,WhatsApp,Veg,1,1,1
+NN100244,Jaipur,19,Monthly Mess,39.3,70.0,19,10,App,High-protein,0,0,1
+NN100245,Bhubaneswar,53,Family Dinner,10.5,316.0,14,8,App,Veg,1,0,0
+NN100246,Coimbatore,23,Lunch+Dinner,38.7,66.0,18,8,WhatsApp,Veg,0,0,1
+NN100247,Indore,30,Weekday Lunch,17.7,128.0,10,8,Corporate HR,Non-veg,0,0,2
+NN100248,Lucknow,28,Weekday Lunch+Snack,13.4,141.0,26,19,App,Veg,0,1,2
+NN100249,Lucknow,29,Weekday Lunch,15.8,123.0,33,13,App,Veg,0,0,2
+NN100250,Indore,19,Lunch+Dinner,47.9,89.0,4,11,WhatsApp,Non-veg,0,0,1
+NN100251,Nagpur,32,Family Dinner,12.8,311.0,8,15,WhatsApp,Veg,0,0,0
+NN100252,Nagpur,24,Monthly Mess,45.8,75.0,19,6,WhatsApp,Veg,0,0,1
+NN100253,Lucknow,30,Weekday Lunch+Snack,15.8,135.0,17,8,App,High-protein,0,0,2
+NN100254,Coimbatore,39,Weekday Lunch,21.6,134.0,23,3,WhatsApp,Non-veg,0,0,2
+NN100255,Nagpur,21,Monthly Mess,41.4,72.0,15,18,Campus rep,Non-veg,0,0,1
+NN100256,Indore,55,Weekend Special,9.6,381.0,15,23,App,Jain,1,0,0
+NN100257,Lucknow,29,Weekday Lunch,17.1,113.0,6,5,WhatsApp,Jain,0,0,2
+NN100258,Nagpur,26,Weekday Lunch+Snack,17.8,99.0,31,6,WhatsApp,Non-veg,0,0,2
+NN100259,Coimbatore,18,Lunch+Dinner,46.9,72.0,9,10,WhatsApp,High-protein,0,0,1
+NN100260,Nagpur,32,Weekday Lunch,20.0,121.0,34,8,WhatsApp,High-protein,0,0,2
+NN100261,Jaipur,35,Weekend Special,10.7,255.0,21,17,App,Veg,0,0,0
+NN100262,Jaipur,36,Weekday Lunch,18.7,119.0,24,9,Corporate HR,Veg,0,0,2
+NN100263,Jaipur,27,Weekday Lunch,21.5,118.0,11,4,App,Veg,0,0,2
+NN100264,Indore,46,Family Dinner,12.5,319.0,3,15,WhatsApp,Veg,1,0,0
+NN100265,Jaipur,31,Weekday Lunch+Snack,16.9,150.0,15,13,Corporate HR,Veg,1,0,2
+NN100266,Lucknow,27,Weekday Lunch,21.6,127.0,22,9,App,Veg,0,1,2
+NN100267,Jaipur,43,Weekday Lunch+Snack,19.4,152.0,4,14,Corporate HR,Veg,0,1,2
+NN100268,Lucknow,30,Weekday Lunch,24.0,146.0,35,4,Corporate HR,Veg,0,0,2
+NN100269,Nagpur,31,Weekday Lunch+Snack,19.3,112.0,30,16,App,Jain,1,0,2
+NN100270,Nagpur,36,Weekday Lunch,18.6,120.0,11,10,Corporate HR,Veg,1,0,2
+NN100271,Bhubaneswar,35,Weekday Lunch+Snack,18.9,142.0,29,12,WhatsApp,Veg,1,0,2
+NN100272,Bhubaneswar,28,Weekday Lunch,22.2,154.0,5,21,Corporate HR,Veg,1,1,2
+NN100273,Lucknow,23,Monthly Mess,40.0,82.0,11,20,Campus rep,Jain,0,1,1
+NN100274,Jaipur,21,Lunch+Dinner,39.0,70.0,4,6,App,Veg,0,1,1
+NN100275,Bhubaneswar,27,Weekday Lunch,20.7,123.0,24,3,WhatsApp,Veg,0,0,2
+NN100276,Bhubaneswar,30,Weekday Lunch+Snack,19.1,149.0,13,14,Corporate HR,Veg,0,0,2
+NN100277,Indore,21,Monthly Mess,38.4,84.0,4,1,App,Veg,0,1,1
+NN100278,Nagpur,31,Family Dinner,9.3,257.0,7,21,App,Non-veg,0,0,0
+NN100279,Nagpur,49,Flexi Pack,12.5,296.0,5,11,App,Veg,1,1,0
+NN100280,Jaipur,27,Weekday Lunch,18.8,148.0,8,15,App,Non-veg,0,0,2
+NN100281,Coimbatore,39,Weekday Lunch,22.6,137.0,34,9,WhatsApp,Veg,0,0,2
+NN100282,Indore,42,Weekday Lunch+Snack,20.5,109.0,35,18,App,High-protein,0,1,2
+NN100283,Lucknow,43,Weekday Lunch,20.9,151.0,8,2,App,Veg,0,0,2
+NN100284,Jaipur,24,Lunch+Dinner,35.3,87.0,14,16,WhatsApp,High-protein,0,0,1
+NN100285,Coimbatore,28,Weekday Lunch,17.4,165.0,8,8,WhatsApp,Non-veg,0,0,2
+NN100286,Bhubaneswar,39,Weekday Lunch,12.1,134.0,29,2,Corporate HR,Veg,1,0,2
+NN100287,Coimbatore,40,Weekday Lunch,16.2,152.0,8,5,WhatsApp,Non-veg,0,0,2
+NN100288,Nagpur,24,Monthly Mess,47.0,64.0,7,5,WhatsApp,Veg,0,0,1
+NN100289,Indore,37,Weekday Lunch+Snack,17.5,146.0,2,4,WhatsApp,High-protein,0,1,2
+NN100290,Bhubaneswar,38,Family Dinner,18.3,333.0,28,18,WhatsApp,High-protein,1,0,0
+NN100291,Bhubaneswar,35,Weekday Lunch,19.3,155.0,10,3,App,Veg,1,0,2
+NN100292,Lucknow,32,Weekend Special,11.3,351.0,21,18,App,Non-veg,1,0,0
+NN100293,Indore,41,Weekday Lunch,14.3,128.0,35,6,WhatsApp,Veg,0,0,2
+NN100294,Coimbatore,31,Family Dinner,14.1,345.0,23,12,App,Non-veg,1,0,0
+NN100295,Jaipur,34,Flexi Pack,10.3,347.0,22,4,WhatsApp,Veg,0,0,0
+NN100296,Bhubaneswar,59,Family Dinner,8.8,208.0,10,7,App,Jain,1,1,0
+NN100297,Lucknow,40,Weekend Special,9.4,299.0,28,9,WhatsApp,Veg,0,1,0
+NN100298,Coimbatore,49,Flexi Pack,8.2,320.0,23,27,WhatsApp,Veg,0,0,0
+NN100299,Nagpur,18,Lunch+Dinner,34.3,73.0,10,2,Campus rep,Non-veg,0,0,1
+NN100300,Coimbatore,41,Weekend Special,3.4,288.0,17,19,WhatsApp,Jain,0,0,0
+NN100301,Coimbatore,38,Weekday Lunch,23.2,144.0,22,7,WhatsApp,Non-veg,1,0,2
+NN100302,Coimbatore,22,Lunch+Dinner,42.3,79.0,16,8,Campus rep,Non-veg,0,0,1
+NN100303,Lucknow,18,Monthly Mess,56.1,82.0,12,21,App,High-protein,0,0,1
+NN100304,Jaipur,43,Flexi Pack,5.2,334.0,27,14,App,Veg,1,0,0
+NN100305,Indore,24,Monthly Mess,40.1,89.0,18,14,Campus rep,Veg,0,1,1
+NN100306,Coimbatore,24,Weekday Lunch+Snack,20.8,161.0,7,9,WhatsApp,Non-veg,0,0,2
+NN100307,Coimbatore,25,Monthly Mess,35.4,64.0,9,17,Campus rep,Jain,0,0,1
+NN100308,Coimbatore,29,Weekday Lunch,21.7,145.0,13,12,WhatsApp,Non-veg,0,0,2
+NN100309,Lucknow,34,Weekday Lunch+Snack,21.2,153.0,12,15,Corporate HR,Veg,0,0,2
+NN100310,Lucknow,25,Monthly Mess,37.2,75.0,3,18,WhatsApp,Veg,0,1,1
+NN100311,Bhubaneswar,39,Weekday Lunch+Snack,18.4,159.0,15,9,Corporate HR,Non-veg,0,0,2
+NN100312,Lucknow,33,Weekday Lunch,20.3,110.0,29,15,App,High-protein,0,0,2
+NN100313,Nagpur,42,Weekday Lunch,18.8,135.0,35,8,Corporate HR,Veg,1,0,2
+NN100314,Coimbatore,29,Weekday Lunch,15.7,107.0,9,18,Corporate HR,Veg,0,0,2
+NN100315,Coimbatore,31,Weekday Lunch+Snack,21.3,129.0,26,9,Corporate HR,Jain,0,0,2
+NN100316,Nagpur,43,Weekday Lunch,23.0,154.0,23,11,WhatsApp,Jain,1,0,2
+NN100317,Indore,18,Lunch+Dinner,40.7,76.0,14,2,Campus rep,Non-veg,0,1,1
+NN100318,Lucknow,28,Weekday Lunch,23.2,148.0,15,11,App,Veg,1,0,2
+NN100319,Nagpur,39,Weekend Special,8.9,283.0,7,15,WhatsApp,Veg,1,0,0
+NN100320,Indore,40,Family Dinner,8.8,324.0,7,6,App,Non-veg,0,0,0
+NN100321,Indore,20,Monthly Mess,51.0,82.0,17,5,WhatsApp,Veg,1,0,1
+NN100322,Jaipur,39,Weekday Lunch,15.5,161.0,5,13,WhatsApp,Non-veg,0,0,2
+NN100323,Indore,18,Monthly Mess,38.2,72.0,10,8,WhatsApp,Non-veg,0,0,1
+NN100324,Nagpur,46,Family Dinner,8.2,325.0,2,7,App,High-protein,0,0,0
+NN100325,Lucknow,24,Lunch+Dinner,48.1,84.0,8,3,Campus rep,Non-veg,0,0,1
+NN100326,Jaipur,34,Flexi Pack,9.7,249.0,13,25,App,High-protein,0,0,0
+NN100327,Nagpur,25,Monthly Mess,40.0,92.0,5,9,WhatsApp,Veg,1,0,1
+NN100328,Jaipur,18,Monthly Mess,51.6,69.0,17,8,App,Veg,0,0,1
+NN100329,Coimbatore,28,Weekday Lunch,19.0,115.0,14,11,App,Veg,0,0,2
+NN100330,Nagpur,21,Monthly Mess,36.8,84.0,7,8,Campus rep,Non-veg,0,0,1
+NN100331,Lucknow,37,Weekday Lunch+Snack,19.7,113.0,17,17,WhatsApp,Non-veg,0,1,2
+NN100332,Jaipur,23,Lunch+Dinner,38.1,71.0,2,0,WhatsApp,Veg,0,0,1
+NN100333,Indore,33,Family Dinner,10.6,300.0,24,13,WhatsApp,Non-veg,1,0,0
+NN100334,Coimbatore,24,Weekday Lunch,17.0,120.0,11,11,App,Non-veg,0,1,2
+NN100335,Jaipur,23,Lunch+Dinner,46.6,77.0,17,12,App,Veg,0,0,1
+NN100336,Coimbatore,27,Weekday Lunch+Snack,18.1,136.0,25,4,WhatsApp,Veg,0,0,2
+NN100337,Jaipur,22,Lunch+Dinner,33.5,84.0,9,3,WhatsApp,Veg,0,0,1
+NN100338,Indore,44,Weekday Lunch+Snack,18.6,149.0,3,4,WhatsApp,Non-veg,0,0,2
+NN100339,Coimbatore,58,Flexi Pack,3.6,290.0,16,18,App,Non-veg,1,0,0
+NN100340,Indore,31,Weekday Lunch,20.9,127.0,29,10,WhatsApp,High-protein,0,0,2
+NN100341,Coimbatore,40,Weekend Special,8.8,225.0,20,7,App,Veg,0,1,2
+NN100342,Coimbatore,49,Family Dinner,14.3,288.0,12,24,App,Veg,0,0,0
+NN100343,Bhubaneswar,23,Monthly Mess,33.7,67.0,16,5,App,Non-veg,0,0,1
+NN100344,Lucknow,55,Weekend Special,6.5,317.0,27,16,App,Non-veg,0,1,0
+NN100345,Bhubaneswar,54,Family Dinner,7.7,277.0,14,24,App,Veg,0,0,0
+NN100346,Coimbatore,38,Family Dinner,8.0,298.0,12,15,App,Jain,1,0,0
+NN100347,Jaipur,28,Weekday Lunch+Snack,17.1,161.0,10,7,Corporate HR,Non-veg,0,0,2
+NN100348,Lucknow,19,Monthly Mess,51.3,79.0,10,7,WhatsApp,Veg,1,0,1
+NN100349,Bhubaneswar,25,Weekday Lunch,15.6,129.0,9,0,App,Veg,0,0,2
+NN100350,Lucknow,20,Lunch+Dinner,36.1,94.0,19,0,WhatsApp,Veg,0,0,1
+NN100351,Coimbatore,26,Weekday Lunch,16.4,126.0,33,10,App,Veg,0,0,2
+NN100352,Lucknow,22,Monthly Mess,49.0,81.0,3,2,App,Non-veg,1,1,1
+NN100353,Coimbatore,21,Monthly Mess,35.9,64.0,1,12,App,High-protein,0,0,1
+NN100354,Bhubaneswar,25,Monthly Mess,45.2,85.0,19,6,App,Veg,1,1,1
+NN100355,Nagpur,21,Lunch+Dinner,34.5,92.0,8,1,WhatsApp,Veg,1,0,1
+NN100356,Jaipur,37,Family Dinner,10.2,325.0,18,6,App,Veg,1,0,0
+NN100357,Nagpur,37,Flexi Pack,4.7,276.0,13,16,WhatsApp,Non-veg,0,0,0
+NN100358,Indore,22,Lunch+Dinner,42.3,93.0,10,5,WhatsApp,Veg,0,1,1
+NN100359,Lucknow,21,Monthly Mess,48.5,58.0,10,2,App,Veg,1,0,1
+NN100360,Jaipur,40,Family Dinner,3.0,276.0,8,9,WhatsApp,Jain,1,0,0
+NN100361,Bhubaneswar,41,Weekday Lunch+Snack,18.4,121.0,18,3,Corporate HR,Veg,0,0,2
+NN100362,Bhubaneswar,37,Weekday Lunch,17.3,140.0,11,6,WhatsApp,Veg,0,0,2
+NN100363,Coimbatore,27,Weekday Lunch,15.6,120.0,33,11,WhatsApp,Veg,0,0,2
+NN100364,Jaipur,25,Monthly Mess,38.5,84.0,18,15,App,Veg,1,0,1
+NN100365,Lucknow,41,Weekday Lunch,19.7,175.0,13,5,Corporate HR,Non-veg,0,0,2
+NN100366,Jaipur,39,Family Dinner,11.1,388.0,27,13,WhatsApp,Non-veg,0,0,0
+NN100367,Bhubaneswar,24,Lunch+Dinner,43.8,64.0,7,1,WhatsApp,Non-veg,0,0,1
+NN100368,Jaipur,32,Weekday Lunch+Snack,17.8,146.0,15,2,WhatsApp,Non-veg,0,0,2
+NN100369,Jaipur,51,Weekend Special,9.3,303.0,4,7,WhatsApp,Veg,0,0,0
+NN100370,Indore,53,Family Dinner,11.7,306.0,1,10,App,Veg,0,0,0
+NN100371,Indore,32,Weekday Lunch,20.8,146.0,3,15,Corporate HR,Veg,0,0,2
+NN100372,Coimbatore,37,Weekday Lunch+Snack,18.8,133.0,11,6,App,Veg,0,0,2
+NN100373,Lucknow,35,Weekday Lunch+Snack,12.5,126.0,26,15,WhatsApp,Non-veg,0,0,2
+NN100374,Bhubaneswar,27,Weekday Lunch,17.0,104.0,26,13,Corporate HR,Veg,0,1,2
+NN100375,Bhubaneswar,26,Weekday Lunch,14.6,145.0,22,6,App,Jain,1,0,2
+NN100376,Nagpur,56,Family Dinner,11.3,201.0,3,24,WhatsApp,Veg,1,0,0
+NN100377,Coimbatore,27,Weekday Lunch,17.0,124.0,4,3,App,Non-veg,1,0,2
+NN100378,Jaipur,28,Weekday Lunch,20.9,133.0,35,5,App,Non-veg,1,0,2
+NN100379,Indore,24,Monthly Mess,41.6,67.0,14,9,WhatsApp,Veg,0,1,1
+NN100380,Jaipur,24,Monthly Mess,43.4,74.0,17,4,Campus rep,Veg,0,0,1
+NN100381,Coimbatore,51,Family Dinner,13.4,327.0,8,10,App,Jain,1,0,0
+NN100382,Jaipur,55,Weekend Special,5.0,334.0,1,12,WhatsApp,Non-veg,0,0,0
+NN100383,Lucknow,24,Monthly Mess,47.3,84.0,1,1,Campus rep,Jain,1,0,1
+NN100384,Indore,42,Weekday Lunch,13.8,121.0,3,8,Corporate HR,Veg,0,0,2
+NN100385,Bhubaneswar,48,Family Dinner,7.9,277.0,17,19,WhatsApp,Veg,0,1,0
+NN100386,Nagpur,22,Monthly Mess,33.8,58.0,16,2,WhatsApp,High-protein,0,0,1
+NN100387,Coimbatore,51,Family Dinner,9.0,350.0,6,14,WhatsApp,Non-veg,1,0,0
+NN100388,Jaipur,40,Weekday Lunch,22.4,157.0,29,20,Corporate HR,Non-veg,0,0,2
+NN100389,Indore,54,Family Dinner,6.9,329.0,10,9,WhatsApp,Veg,0,0,0
+NN100390,Jaipur,20,Monthly Mess,48.1,84.0,2,9,App,Veg,1,0,1
+NN100391,Bhubaneswar,41,Weekday Lunch,16.9,116.0,13,7,Corporate HR,Jain,1,0,2
+NN100392,Lucknow,25,Lunch+Dinner,39.8,83.0,2,2,WhatsApp,Non-veg,1,0,1
+NN100393,Lucknow,21,Monthly Mess,43.5,89.0,19,14,App,Veg,0,0,1
+NN100394,Lucknow,24,Weekday Lunch,18.5,112.0,11,10,WhatsApp,Jain,1,0,2
+NN100395,Coimbatore,19,Monthly Mess,40.1,68.0,5,13,Campus rep,Veg,0,0,1
+NN100396,Jaipur,34,Family Dinner,8.6,329.0,17,2,WhatsApp,Non-veg,1,0,0
+NN100397,Indore,27,Weekday Lunch+Snack,17.4,165.0,19,15,App,High-protein,0,0,2
+NN100398,Bhubaneswar,20,Monthly Mess,52.5,81.0,17,10,WhatsApp,Non-veg,1,0,1
+NN100399,Nagpur,40,Weekday Lunch,18.9,146.0,23,29,WhatsApp,Veg,1,0,0
+NN100400,Lucknow,35,Weekday Lunch,17.9,154.0,6,11,Corporate HR,Non-veg,0,0,2
+NN100401,Indore,47,Family Dinner,10.7,272.0,14,14,App,Veg,1,0,0
+NN100402,Bhubaneswar,50,Weekend Special,7.3,326.0,12,1,WhatsApp,Non-veg,1,0,0
+NN100403,Lucknow,37,Weekday Lunch,15.3,117.0,25,5,WhatsApp,High-protein,1,0,2
+NN100404,Indore,55,Family Dinner,7.2,212.0,5,17,App,Veg,1,1,0
+NN100405,Lucknow,49,Weekend Special,5.6,390.0,19,3,WhatsApp,Non-veg,1,0,0
+NN100406,Bhubaneswar,32,Weekday Lunch,20.2,123.0,31,5,App,High-protein,1,0,2
+NN100407,Coimbatore,55,Family Dinner,12.8,262.0,1,15,WhatsApp,Veg,0,1,0
+NN100408,Lucknow,40,Weekday Lunch,17.8,123.0,17,7,App,Non-veg,0,0,2
+NN100409,Coimbatore,47,Family Dinner,13.3,304.0,19,12,App,Veg,1,0,0
+NN100410,Bhubaneswar,25,Lunch+Dinner,47.8,86.0,15,3,WhatsApp,Non-veg,0,0,1
+NN100411,Indore,22,Lunch+Dinner,34.5,77.0,3,10,WhatsApp,Veg,1,0,1
+NN100412,Coimbatore,32,Weekday Lunch,16.6,141.0,35,7,Corporate HR,Veg,0,0,2
+NN100413,Lucknow,38,Family Dinner,13.2,310.0,5,4,WhatsApp,Non-veg,0,1,0
+NN100414,Jaipur,44,Weekday Lunch,17.6,139.0,10,7,Corporate HR,Non-veg,0,1,2
+NN100415,Bhubaneswar,35,Weekday Lunch+Snack,18.2,179.0,16,2,App,Veg,1,0,2
+NN100416,Coimbatore,38,Weekday Lunch+Snack,17.7,149.0,25,9,Corporate HR,Non-veg,0,0,2
+NN100417,Nagpur,57,Family Dinner,14.1,263.0,1,26,App,Veg,1,0,0
+NN100418,Bhubaneswar,24,Weekday Lunch,17.8,96.0,15,4,Corporate HR,Veg,1,0,2
+NN100419,Lucknow,55,Flexi Pack,13.8,344.0,3,18,App,Veg,0,1,0
+NN100420,Jaipur,22,Monthly Mess,46.8,86.0,9,5,WhatsApp,Jain,0,1,1
+NN100421,Coimbatore,37,Weekday Lunch,18.7,136.0,7,6,App,Veg,0,0,2
+NN100422,Coimbatore,25,Weekday Lunch,23.5,108.0,25,10,App,High-protein,0,1,2
+NN100423,Bhubaneswar,29,Weekday Lunch,19.7,102.0,8,8,Corporate HR,Veg,0,1,2
+NN100424,Indore,21,Monthly Mess,47.0,71.0,17,10,WhatsApp,Non-veg,0,0,1
+NN100425,Nagpur,32,Flexi Pack,5.2,339.0,14,12,App,Veg,1,0,0
+NN100426,Coimbatore,32,Weekday Lunch,20.1,133.0,6,10,Corporate HR,Non-veg,0,0,2
+NN100427,Coimbatore,55,Family Dinner,7.6,344.0,13,15,WhatsApp,Non-veg,0,0,0
+NN100428,Coimbatore,34,Weekday Lunch,14.7,127.0,35,18,App,Veg,0,0,2
+NN100429,Jaipur,35,Family Dinner,11.6,294.0,13,27,App,Non-veg,1,0,0
+NN100430,Nagpur,42,Weekend Special,9.6,262.0,13,6,App,Non-veg,1,0,0
+NN100431,Nagpur,37,Family Dinner,7.3,385.0,19,33,WhatsApp,Veg,1,0,0
+NN100432,Jaipur,20,Monthly Mess,51.2,82.0,13,13,App,Non-veg,0,1,1
+NN100433,Coimbatore,43,Family Dinner,5.5,324.0,1,6,App,Veg,0,0,0
+NN100434,Lucknow,32,Weekday Lunch+Snack,19.0,134.0,4,7,Corporate HR,Non-veg,0,0,2
+NN100435,Coimbatore,29,Weekday Lunch,20.1,127.0,10,1,App,Veg,0,1,2
+NN100436,Coimbatore,33,Weekday Lunch,20.4,122.0,4,14,Corporate HR,Jain,0,0,2
+NN100437,Coimbatore,25,Lunch+Dinner,41.5,74.0,9,9,App,Veg,1,0,1
+NN100438,Nagpur,25,Monthly Mess,50.1,79.0,4,3,WhatsApp,Jain,0,1,1
+NN100439,Jaipur,21,Monthly Mess,39.0,89.0,8,2,WhatsApp,High-protein,0,0,1
+NN100440,Coimbatore,30,Family Dinner,9.0,346.0,1,1,WhatsApp,Non-veg,1,0,0
+NN100441,Lucknow,37,Weekday Lunch,17.0,145.0,30,15,Corporate HR,Non-veg,0,0,2
+NN100442,Coimbatore,19,Lunch+Dinner,43.4,80.0,7,1,App,Veg,0,0,1
+NN100443,Jaipur,32,Weekday Lunch,16.4,141.0,6,5,App,Non-veg,0,0,2
+NN100444,Lucknow,30,Weekday Lunch,21.2,150.0,6,6,WhatsApp,Jain,0,0,2
+NN100445,Nagpur,22,Lunch+Dinner,45.8,66.0,12,14,App,Veg,1,0,1
+NN100446,Bhubaneswar,45,Weekend Special,9.5,348.0,21,10,App,Veg,0,0,0
+NN100447,Bhubaneswar,20,Lunch+Dinner,43.8,68.0,3,19,App,High-protein,1,0,1
+NN100448,Jaipur,44,Weekday Lunch,18.4,148.0,11,1,WhatsApp,Non-veg,0,0,2
+NN100449,Lucknow,25,Monthly Mess,43.6,79.0,3,8,WhatsApp,Non-veg,1,1,1
+NN100450,Indore,40,Weekday Lunch,18.8,156.0,6,10,App,High-protein,0,0,2
+NN100451,Bhubaneswar,50,Family Dinner,10.2,334.0,17,10,App,Veg,0,0,0
+NN100452,Lucknow,20,Lunch+Dinner,42.3,74.0,6,7,App,Non-veg,0,1,1
+NN100453,Jaipur,31,Weekday Lunch,15.6,127.0,10,3,Corporate HR,Non-veg,0,0,2
+NN100454,Bhubaneswar,40,Weekday Lunch,14.3,111.0,24,0,App,Jain,1,0,2
+NN100455,Indore,28,Weekday Lunch,22.0,142.0,25,2,WhatsApp,Veg,0,0,2
+NN100456,Bhubaneswar,30,Family Dinner,6.8,311.0,10,12,App,Veg,1,0,0
+NN100457,Bhubaneswar,22,Monthly Mess,38.8,73.0,3,12,App,Veg,0,1,1
+NN100458,Coimbatore,48,Family Dinner,8.0,407.0,19,5,App,Non-veg,1,0,0
+NN100459,Jaipur,20,Monthly Mess,46.7,84.0,11,4,App,Veg,1,0,1
+NN100460,Indore,23,Lunch+Dinner,43.1,94.0,9,16,WhatsApp,Non-veg,1,0,1
+NN100461,Jaipur,28,Weekday Lunch,18.8,146.0,18,4,WhatsApp,Jain,0,0,2
+NN100462,Bhubaneswar,39,Weekend Special,12.7,345.0,19,10,WhatsApp,Veg,0,1,0
+NN100463,Nagpur,41,Weekday Lunch,22.0,137.0,28,9,Corporate HR,Veg,0,0,2
+NN100464,Lucknow,22,Monthly Mess,34.9,89.0,8,10,Campus rep,Veg,0,0,1
+NN100465,Jaipur,19,Monthly Mess,44.7,74.0,2,3,WhatsApp,Veg,1,1,1
+NN100466,Nagpur,25,Monthly Mess,38.2,76.0,6,17,WhatsApp,Veg,0,1,1
+NN100467,Nagpur,45,Weekend Special,8.8,228.0,18,14,App,Non-veg,1,0,0
+NN100468,Lucknow,32,Weekday Lunch,19.6,126.0,21,8,WhatsApp,Veg,0,0,2
+NN100469,Bhubaneswar,25,Lunch+Dinner,34.9,88.0,3,3,WhatsApp,Jain,0,0,1
+NN100470,Lucknow,28,Weekday Lunch,19.5,104.0,21,2,Corporate HR,Non-veg,0,0,2
+NN100471,Bhubaneswar,20,Monthly Mess,34.2,77.0,7,11,App,Non-veg,1,0,1
+NN100472,Jaipur,32,Weekday Lunch,18.4,130.0,19,10,WhatsApp,Veg,0,1,2
+NN100473,Nagpur,33,Weekday Lunch+Snack,19.8,149.0,24,19,WhatsApp,Veg,1,1,2
+NN100474,Indore,31,Weekday Lunch,21.2,121.0,30,5,Corporate HR,Veg,0,0,2
+NN100475,Coimbatore,42,Weekday Lunch,21.1,101.0,35,16,App,Veg,0,1,2
+NN100476,Nagpur,30,Weekday Lunch,14.9,115.0,17,2,App,Veg,0,0,2
+NN100477,Jaipur,23,Monthly Mess,37.0,68.0,16,10,Campus rep,Veg,1,1,1
+NN100478,Coimbatore,22,Monthly Mess,40.6,74.0,1,8,WhatsApp,Jain,1,0,1
+NN100479,Jaipur,25,Weekday Lunch,19.9,97.0,27,16,Corporate HR,Jain,0,0,2
+NN100480,Nagpur,38,Weekday Lunch,19.1,142.0,17,13,App,Veg,1,1,2
+NN100481,Indore,33,Weekday Lunch,20.8,158.0,27,2,WhatsApp,High-protein,0,0,2
+NN100482,Bhubaneswar,22,Monthly Mess,44.5,75.0,9,24,App,Veg,0,0,1
+NN100483,Nagpur,26,Weekday Lunch,18.7,136.0,14,5,App,Veg,0,0,2
+NN100484,Bhubaneswar,39,Weekday Lunch,21.0,165.0,26,13,WhatsApp,Veg,0,1,2
+NN100485,Nagpur,30,Weekday Lunch,18.2,134.0,16,11,App,Veg,0,0,2
+NN100486,Bhubaneswar,18,Lunch+Dinner,42.1,64.0,16,5,WhatsApp,Non-veg,1,0,1
+NN100487,Nagpur,37,Weekday Lunch+Snack,11.8,126.0,26,8,Corporate HR,High-protein,0,0,2
+NN100488,Jaipur,22,Lunch+Dinner,41.6,78.0,16,12,WhatsApp,High-protein,0,1,1
+NN100489,Indore,23,Lunch+Dinner,41.7,63.0,15,1,Campus rep,Non-veg,0,0,1
+NN100490,Nagpur,23,Lunch+Dinner,45.6,77.0,9,1,WhatsApp,Veg,0,0,1
+NN100491,Indore,20,Lunch+Dinner,38.7,71.0,4,28,WhatsApp,Veg,0,1,1
+NN100492,Indore,25,Monthly Mess,42.6,68.0,5,11,WhatsApp,Veg,1,0,1
+NN100493,Indore,32,Weekday Lunch,16.1,124.0,13,4,App,Veg,0,0,2
+NN100494,Lucknow,47,Flexi Pack,6.0,292.0,23,16,App,Jain,1,0,0
+NN100495,Jaipur,23,Monthly Mess,38.1,90.0,14,14,App,Non-veg,0,0,1
+NN100496,Jaipur,40,Weekday Lunch+Snack,19.1,130.0,8,5,Corporate HR,Veg,0,0,2
+NN100497,Indore,22,Lunch+Dinner,40.8,69.0,17,6,Campus rep,Veg,0,0,1
+NN100498,Nagpur,24,Weekday Lunch,19.4,193.0,30,10,WhatsApp,Non-veg,1,0,2
+NN100499,Lucknow,20,Lunch+Dinner,45.9,65.0,18,2,App,Veg,1,0,1
+NN100500,Jaipur,21,Lunch+Dinner,37.1,77.0,9,6,Campus rep,Veg,0,0,1
+NN100501,Nagpur,42,Weekend Special,10.8,280.0,8,10,App,Non-veg,1,0,0
+NN100502,Lucknow,34,Family Dinner,11.7,323.0,5,7,WhatsApp,Veg,1,0,0
+NN100503,Coimbatore,23,Lunch+Dinner,43.7,102.0,19,2,WhatsApp,High-protein,0,1,1
+NN100504,Nagpur,25,Lunch+Dinner,46.9,90.0,19,20,WhatsApp,Non-veg,1,0,1
+NN100505,Indore,42,Flexi Pack,5.9,332.0,23,21,App,Non-veg,0,0,0
+NN100506,Jaipur,33,Weekday Lunch+Snack,15.2,123.0,11,8,WhatsApp,Veg,0,0,2
+NN100507,Nagpur,52,Weekend Special,10.2,328.0,13,21,App,Veg,0,1,0
+NN100508,Jaipur,20,Lunch+Dinner,42.9,80.0,2,6,WhatsApp,High-protein,1,0,1
+NN100509,Coimbatore,25,Weekday Lunch,18.9,125.0,5,2,WhatsApp,Veg,0,1,2
+NN100510,Bhubaneswar,24,Weekday Lunch+Snack,18.7,126.0,32,21,WhatsApp,Veg,0,0,2
+NN100511,Nagpur,49,Flexi Pack,9.0,390.0,10,13,App,Non-veg,1,1,0
+NN100512,Coimbatore,33,Weekday Lunch+Snack,22.5,129.0,23,14,WhatsApp,Non-veg,0,0,2
+NN100513,Nagpur,26,Weekday Lunch,21.9,112.0,23,6,App,Veg,1,0,2
+NN100514,Coimbatore,28,Weekday Lunch,19.7,146.0,16,16,App,Non-veg,0,0,2
+NN100515,Jaipur,41,Weekday Lunch+Snack,19.0,139.0,9,8,WhatsApp,Non-veg,0,0,2
+NN100516,Bhubaneswar,33,Weekday Lunch,21.3,159.0,22,12,WhatsApp,Veg,0,0,2
+NN100517,Nagpur,20,Monthly Mess,41.1,78.0,17,3,WhatsApp,High-protein,0,0,1
+NN100518,Jaipur,37,Weekday Lunch,16.3,153.0,5,3,Corporate HR,Veg,1,0,2
+NN100519,Indore,56,Weekend Special,5.0,343.0,1,9,WhatsApp,Non-veg,0,0,0
+NN100520,Jaipur,46,Family Dinner,6.4,389.0,12,8,WhatsApp,Non-veg,1,0,0
+NN100521,Jaipur,34,Weekday Lunch+Snack,20.4,132.0,33,1,WhatsApp,Non-veg,0,0,2
+NN100522,Coimbatore,44,Weekday Lunch,18.3,126.0,20,5,WhatsApp,Veg,0,1,2
+NN100523,Jaipur,22,Monthly Mess,37.1,85.0,18,17,WhatsApp,Jain,0,0,1
+NN100524,Coimbatore,44,Weekday Lunch,17.2,130.0,4,6,WhatsApp,Non-veg,1,0,2
+NN100525,Coimbatore,39,Weekday Lunch,20.8,121.0,35,0,App,Veg,0,0,2
+NN100526,Lucknow,44,Weekend Special,9.5,329.0,2,14,WhatsApp,Non-veg,1,0,0
+NN100527,Coimbatore,36,Weekend Special,7.8,313.0,4,7,WhatsApp,Veg,0,0,0
+NN100528,Indore,53,Family Dinner,4.8,330.0,24,12,App,Non-veg,1,1,0
+NN100529,Jaipur,28,Weekday Lunch+Snack,19.9,114.0,34,11,Corporate HR,Non-veg,0,0,2
+NN100530,Lucknow,22,Monthly Mess,41.7,95.0,4,14,Campus rep,Veg,1,1,1
+NN100531,Bhubaneswar,22,Monthly Mess,38.8,76.0,2,11,WhatsApp,Jain,0,0,1
+NN100532,Bhubaneswar,24,Weekday Lunch,20.1,111.0,11,11,App,Non-veg,0,1,2
+NN100533,Indore,18,Monthly Mess,40.3,62.0,15,7,WhatsApp,High-protein,0,0,1
+NN100534,Nagpur,37,Weekday Lunch,20.2,162.0,5,4,App,Veg,0,0,2
+NN100535,Nagpur,25,Weekday Lunch+Snack,19.2,138.0,35,11,Corporate HR,Jain,0,0,2
+NN100536,Nagpur,24,Monthly Mess,50.4,91.0,18,10,WhatsApp,Non-veg,0,0,1
+NN100537,Nagpur,39,Weekday Lunch+Snack,20.2,152.0,2,18,Corporate HR,Veg,0,0,0
+NN100538,Indore,30,Weekday Lunch+Snack,20.2,181.0,27,12,App,Veg,0,0,2
+NN100539,Coimbatore,31,Flexi Pack,11.9,230.0,20,0,App,Non-veg,0,0,2
+NN100540,Coimbatore,34,Family Dinner,10.3,362.0,26,18,App,Veg,0,0,0
+NN100541,Nagpur,23,Lunch+Dinner,32.1,63.0,10,8,WhatsApp,Jain,0,0,1
+NN100542,Jaipur,52,Weekend Special,8.5,222.0,24,14,WhatsApp,Non-veg,1,0,0
+NN100543,Jaipur,57,Weekend Special,12.0,306.0,22,9,App,Jain,1,0,0
+NN100544,Nagpur,31,Weekday Lunch,18.2,126.0,27,10,Corporate HR,Veg,0,0,2
+NN100545,Lucknow,30,Weekday Lunch,16.8,117.0,18,17,App,Non-veg,1,1,2
+NN100546,Nagpur,31,Weekday Lunch+Snack,22.6,147.0,19,9,App,Jain,0,0,2
+NN100547,Nagpur,26,Weekday Lunch,20.5,135.0,33,15,App,Jain,0,0,2
+NN100548,Coimbatore,56,Family Dinner,10.1,426.0,7,12,WhatsApp,Jain,0,0,0
+NN100549,Jaipur,24,Weekday Lunch,21.0,135.0,17,9,App,Non-veg,0,0,2
+NN100550,Coimbatore,20,Lunch+Dinner,42.2,92.0,16,5,WhatsApp,Veg,0,1,1
+NN100551,Nagpur,27,Weekday Lunch,20.9,155.0,35,11,App,High-protein,0,0,2
+NN100552,Nagpur,31,Weekday Lunch,20.0,141.0,3,16,App,Jain,1,0,2
+NN100553,Jaipur,45,Flexi Pack,1.0,419.0,13,27,App,Veg,0,1,0
+NN100554,Jaipur,41,Weekday Lunch+Snack,19.4,157.0,17,7,App,Non-veg,0,0,2
+NN100555,Lucknow,26,Weekday Lunch,22.3,124.0,32,0,Corporate HR,Veg,0,0,2
+NN100556,Indore,41,Weekday Lunch,17.2,160.0,12,8,Corporate HR,Veg,0,1,2
+NN100557,Nagpur,25,Monthly Mess,40.8,80.0,1,4,WhatsApp,Non-veg,0,0,1
+NN100558,Lucknow,24,Lunch+Dinner,37.2,77.0,3,0,App,Veg,0,0,1
+NN100559,Jaipur,23,Monthly Mess,39.9,81.0,5,10,WhatsApp,Veg,1,0,1
+NN100560,Coimbatore,25,Weekday Lunch,20.3,152.0,7,5,App,Non-veg,0,0,2
+NN100561,Bhubaneswar,37,Weekday Lunch,18.6,99.0,8,7,App,Veg,0,0,2
+NN100562,Coimbatore,57,Weekend Special,13.3,343.0,15,24,WhatsApp,High-protein,1,1,0
+NN100563,Bhubaneswar,21,Monthly Mess,34.7,70.0,9,7,WhatsApp,Jain,0,0,1
+NN100564,Coimbatore,20,Monthly Mess,44.4,72.0,16,5,WhatsApp,Jain,0,0,1
+NN100565,Indore,24,Lunch+Dinner,42.9,78.0,11,4,App,Non-veg,0,0,1
+NN100566,Lucknow,43,Flexi Pack,8.8,307.0,29,24,WhatsApp,High-protein,1,1,0
+NN100567,Bhubaneswar,26,Weekday Lunch,23.3,171.0,33,6,Corporate HR,Veg,0,0,2
+NN100568,Coimbatore,32,Weekday Lunch,18.2,132.0,17,20,WhatsApp,Veg,0,1,2
+NN100569,Indore,22,Lunch+Dinner,50.1,80.0,7,11,App,Jain,0,0,1
+NN100570,Indore,42,Weekday Lunch,18.4,166.0,15,0,Corporate HR,Veg,0,0,2
+NN100571,Lucknow,38,Family Dinner,9.5,334.0,3,13,App,Veg,0,0,0
+NN100572,Indore,18,Monthly Mess,45.1,60.0,4,12,App,Veg,0,0,1
+NN100573,Jaipur,37,Family Dinner,12.1,454.0,4,1,WhatsApp,Non-veg,1,0,0
+NN100574,Indore,46,Family Dinner,4.7,366.0,17,4,App,Veg,0,0,0
+NN100575,Bhubaneswar,19,Monthly Mess,41.6,79.0,4,9,WhatsApp,Veg,0,0,1
+NN100576,Jaipur,43,Family Dinner,7.3,285.0,1,8,App,Veg,0,0,0
+NN100577,Lucknow,19,Monthly Mess,44.8,76.0,6,4,App,High-protein,1,0,1
+NN100578,Lucknow,56,Weekend Special,4.6,320.0,6,15,App,Non-veg,1,0,0
+NN100579,Lucknow,37,Weekday Lunch+Snack,11.5,145.0,11,6,WhatsApp,Veg,0,0,2
+NN100580,Nagpur,22,Monthly Mess,37.7,68.0,1,2,WhatsApp,Non-veg,0,0,1
+NN100581,Bhubaneswar,25,Monthly Mess,35.5,84.0,13,8,WhatsApp,Veg,0,0,1
+NN100582,Jaipur,35,Weekday Lunch,22.6,142.0,26,3,App,Veg,0,0,2
+NN100583,Jaipur,37,Weekday Lunch+Snack,18.8,111.0,28,7,Corporate HR,Veg,1,0,2
+NN100584,Nagpur,33,Flexi Pack,7.8,256.0,13,13,WhatsApp,Veg,1,0,0
+NN100585,Indore,22,Lunch+Dinner,40.8,89.0,18,9,Campus rep,Veg,0,0,1
+NN100586,Bhubaneswar,42,Weekday Lunch,20.6,148.0,10,1,App,Non-veg,1,0,2
+NN100587,Nagpur,28,Weekday Lunch,12.5,172.0,7,2,WhatsApp,Veg,0,0,2
+NN100588,Bhubaneswar,41,Weekday Lunch,15.6,149.0,9,20,Corporate HR,Veg,1,0,0
+NN100589,Bhubaneswar,37,Weekday Lunch+Snack,20.2,153.0,10,14,Corporate HR,Jain,1,0,2
+NN100590,Lucknow,43,Family Dinner,9.9,318.0,13,31,WhatsApp,Jain,1,0,0
+NN100591,Bhubaneswar,29,Weekday Lunch,17.2,143.0,14,0,App,Veg,0,1,2
+NN100592,Nagpur,25,Weekday Lunch,18.3,130.0,9,13,Corporate HR,Veg,0,0,2
+NN100593,Bhubaneswar,23,Monthly Mess,42.9,87.0,19,7,WhatsApp,Veg,0,0,1
+NN100594,Bhubaneswar,34,Weekday Lunch+Snack,19.9,170.0,26,14,App,Veg,0,0,2
+NN100595,Indore,37,Weekday Lunch,17.4,121.0,30,20,Corporate HR,Non-veg,1,0,2
+NN100596,Bhubaneswar,20,Lunch+Dinner,43.4,72.0,17,4,WhatsApp,Non-veg,1,0,1
+NN100597,Jaipur,21,Monthly Mess,52.4,91.0,12,0,App,Veg,1,0,1
+NN100598,Jaipur,43,Flexi Pack,9.1,193.0,13,14,WhatsApp,Veg,0,0,0
+NN100599,Coimbatore,20,Lunch+Dinner,43.1,79.0,7,6,App,Non-veg,0,0,1

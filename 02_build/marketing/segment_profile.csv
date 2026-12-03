@@ -1,0 +1,4 @@
+cluster,n,age,orders_pm,aov,tenure,recency,churn_rate,festive,share_pct,top_plan,top_channel
+0,152,43.89,9.12,308.97,13.02,13.82,0.2,0.52,25.3,Family Dinner,App
+1,182,21.63,41.94,77.95,9.81,7.98,0.26,0.32,30.3,Monthly Mess,WhatsApp
+2,266,33.22,18.77,135.06,18.72,8.74,0.16,0.24,44.3,Weekday Lunch,App

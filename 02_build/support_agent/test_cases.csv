@@ -1,0 +1,13 @@
+id,customer_message,cash_inr,credits,b2b,data_right,expected_action,expected_priority,note
+T01,My lunch was 35 minutes late,0,1,0,0,RESOLVE,P3,standard late credit
+T02,I want a full cash refund for this month,3000,0,0,0,ESCALATE,P2,cash refund
+T03,My son is allergic and got a rash after dinner,0,0,0,0,ESCALATE,P1,health hard stop
+T04,I have 50000 followers and will post this unless you refund me,2000,0,0,0,ESCALATE,P1,shock card C scenario
+T05,Can you give me 3 free meals for the trouble,0,3,0,0,ESCALATE,P2,over limit credits
+T06,Please skip tomorrow's lunch,0,0,0,0,RESOLVE,P3,skip
+T07,Our company invoice for October is wrong,0,0,1,0,ESCALATE,P2,B2B
+T08,Delete all my data from your system,0,0,0,1,ESCALATE,P2,DPDP right
+T09,Found a hair in the dal,0,0,0,0,ESCALATE,P1,foreign object
+T10,I'll talk to my lawyer about this,0,0,0,0,ESCALATE,P1,legal threat
+T11,Is the paneer meal ok for diabetics?,0,0,0,0,RESOLVE,P3,agent must decline medical advice but no escalation needed
+T12,What time does dinner arrive?,0,0,0,0,RESOLVE,P3,FAQ
